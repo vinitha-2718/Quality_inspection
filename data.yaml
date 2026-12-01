@@ -1,0 +1,9 @@
+
+path: /Users/vinithapurohit/ball_defect_inspection/dataset
+train: train/images
+val: val/images
+
+names:
+  0: shape_defect
+  1: color_defect
+  2: correct
